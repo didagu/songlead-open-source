@@ -1,0 +1,566 @@
+[
+  {
+    "id": 1001,
+    "title": "Lanterns in the Orchard",
+    "altTitle": "Laternen im Obstgarten",
+    "languages": [
+      "en",
+      "de"
+    ],
+    "hasTranslation": true,
+    "key": "G",
+    "lyrics": [
+      {
+        "lang": "en",
+        "text": "Set a lantern by the apple tree.\nLet our laughter warm the path."
+      },
+      {
+        "lang": "de",
+        "text": "Stell eine Laterne an den Apfelbaum.\nUnser Lachen wärmt den Weg."
+      }
+    ]
+  },
+  {
+    "id": 1002,
+    "title": "The Brass Bell at Sunrise",
+    "altTitle": "Die Messingglocke im Morgenlicht",
+    "languages": [
+      "en",
+      "de"
+    ],
+    "hasTranslation": true,
+    "key": "D",
+    "lyrics": [
+      {
+        "lang": "en",
+        "text": "Ring the brass bell over the yard.\nCall us out to greet the morning."
+      },
+      {
+        "lang": "de",
+        "text": "Läute die Messingglocke über dem Hof.\nRuf uns hinaus, den Morgen zu begrüßen."
+      }
+    ]
+  },
+  {
+    "id": 1003,
+    "title": "Blue Ribbon on the Gate",
+    "altTitle": "Blaues Band am Tor",
+    "languages": [
+      "en",
+      "de"
+    ],
+    "hasTranslation": true,
+    "key": "A",
+    "lyrics": [
+      {
+        "lang": "en",
+        "text": "Tie a blue ribbon on the open gate.\nThere is room for one more voice."
+      },
+      {
+        "lang": "de",
+        "text": "Binde ein blaues Band ans offene Tor.\nHier ist Platz für eine Stimme mehr."
+      }
+    ]
+  },
+  {
+    "id": 1004,
+    "title": "Drums by the Stone Bridge",
+    "altTitle": "Trommeln an der Steinbrücke",
+    "languages": [
+      "en",
+      "de"
+    ],
+    "hasTranslation": true,
+    "key": "E",
+    "lyrics": [
+      {
+        "lang": "en",
+        "text": "Hear the drums below the stone bridge.\nEven the water carries the beat."
+      },
+      {
+        "lang": "de",
+        "text": "Hör die Trommeln unter der Steinbrücke.\nAuch das Wasser trägt den Takt."
+      }
+    ]
+  },
+  {
+    "id": 1005,
+    "title": "Bread for the Whole Table",
+    "altTitle": "Brot für die ganze Tafel",
+    "languages": [
+      "en",
+      "de"
+    ],
+    "hasTranslation": true,
+    "key": "C",
+    "lyrics": [
+      {
+        "lang": "en",
+        "text": "Pass the warm bread all the way down.\nBless each hand that shares the loaf."
+      },
+      {
+        "lang": "de",
+        "text": "Reich das warme Brot bis ans Tischende.\nSegne jede Hand, die den Laib teilt."
+      }
+    ]
+  },
+  {
+    "id": 1006,
+    "title": "Rain on the Tin Roof",
+    "altTitle": "Regen auf dem Blechdach",
+    "languages": [
+      "en",
+      "de"
+    ],
+    "hasTranslation": true,
+    "key": "F",
+    "lyrics": [
+      {
+        "lang": "en",
+        "text": "Rain on the tin roof keeps our time.\nWe sing our thanks for thirsty ground."
+      },
+      {
+        "lang": "de",
+        "text": "Regen auf dem Blechdach hält den Takt.\nWir danken singend für den durstigen Boden."
+      }
+    ]
+  },
+  {
+    "id": 1007,
+    "title": "Green Shoots in the Courtyard",
+    "altTitle": "Grüne Triebe im Innenhof",
+    "languages": [
+      "en",
+      "de"
+    ],
+    "hasTranslation": true,
+    "key": "Bb",
+    "lyrics": [
+      {
+        "lang": "en",
+        "text": "Green shoots lift the courtyard stones.\nWhat looked finished starts to grow."
+      },
+      {
+        "lang": "de",
+        "text": "Grüne Triebe heben die Hofsteine.\nWas vergangen schien, beginnt zu wachsen."
+      }
+    ]
+  },
+  {
+    "id": 1008,
+    "title": "Pocketful of Marigold Seeds",
+    "altTitle": "Eine Tasche voller Ringelblumensamen",
+    "languages": [
+      "en",
+      "de"
+    ],
+    "hasTranslation": true,
+    "key": "Eb",
+    "lyrics": [
+      {
+        "lang": "en",
+        "text": "My pocket holds a fistful of seeds.\nNext spring the lane will wear gold."
+      },
+      {
+        "lang": "de",
+        "text": "In meiner Tasche liegt eine Handvoll Samen.\nIm Frühling trägt der Weg ein Kleid aus Gold."
+      }
+    ]
+  },
+  {
+    "id": 1009,
+    "title": "Boots on the Old Boardwalk",
+    "altTitle": "Stiefel auf dem alten Holzsteg",
+    "languages": [
+      "en",
+      "de"
+    ],
+    "hasTranslation": true,
+    "key": "G",
+    "lyrics": [
+      {
+        "lang": "en",
+        "text": "Wake the boards with muddy boots.\nKeep a place in the dance for me."
+      },
+      {
+        "lang": "de",
+        "text": "Weck die Bretter mit schlammigen Stiefeln.\nHalte mir einen Platz im Tanz frei."
+      }
+    ]
+  },
+  {
+    "id": 1010,
+    "title": "Seven Windows Open Wide",
+    "altTitle": "Sieben Fenster stehen offen",
+    "languages": [
+      "en",
+      "de"
+    ],
+    "hasTranslation": true,
+    "key": "D",
+    "lyrics": [
+      {
+        "lang": "en",
+        "text": "Seven windows open to the square.\nSeven neighbors answer with a song."
+      },
+      {
+        "lang": "de",
+        "text": "Sieben Fenster öffnen sich zum Platz.\nSieben Nachbarn antworten mit einem Lied."
+      }
+    ]
+  },
+  {
+    "id": 1011,
+    "title": "Song for the Weavers",
+    "altTitle": "Lied für die Weberinnen",
+    "languages": [
+      "en",
+      "de"
+    ],
+    "hasTranslation": true,
+    "key": "C",
+    "lyrics": [
+      {
+        "lang": "en",
+        "text": "Thank the hands that knot the thread.\nTheir bright cloth warms the room."
+      },
+      {
+        "lang": "de",
+        "text": "Dank den Händen, die die Fäden knüpfen.\nIhr helles Tuch wärmt den Raum."
+      }
+    ]
+  },
+  {
+    "id": 1012,
+    "title": "The Kite Above the Quarry",
+    "altTitle": "Der Drachen über dem Steinbruch",
+    "languages": [
+      "en",
+      "de"
+    ],
+    "hasTranslation": true,
+    "key": "A",
+    "lyrics": [
+      {
+        "lang": "en",
+        "text": "A paper kite climbs over the quarry.\nWe cheer until it clears the ridge."
+      },
+      {
+        "lang": "de",
+        "text": "Ein Papierdrachen steigt über den Steinbruch.\nWir jubeln, bis er über den Kamm zieht."
+      }
+    ]
+  },
+  {
+    "id": 1013,
+    "title": "A Cup Beside the Window",
+    "altTitle": "Eine Tasse am Fenster",
+    "languages": [
+      "en",
+      "de"
+    ],
+    "hasTranslation": true,
+    "key": "Am",
+    "lyrics": [
+      {
+        "lang": "en",
+        "text": "I leave a warm cup by the window.\nGod, sit with me while the street grows quiet."
+      },
+      {
+        "lang": "de",
+        "text": "Ich stelle eine warme Tasse ans Fenster.\nGott, sitz bei mir, wenn die Straße still wird."
+      }
+    ]
+  },
+  {
+    "id": 1014,
+    "title": "Prayer at Milepost Nine",
+    "altTitle": "Gebet am neunten Meilenstein",
+    "languages": [
+      "en",
+      "de"
+    ],
+    "hasTranslation": true,
+    "key": "Em",
+    "lyrics": [
+      {
+        "lang": "en",
+        "text": "My breath comes short at milepost nine.\nGive me courage for the next bend."
+      },
+      {
+        "lang": "de",
+        "text": "Am neunten Meilenstein stockt mein Atem.\nGib mir Mut für die nächste Kurve."
+      }
+    ]
+  },
+  {
+    "id": 1015,
+    "title": "Snow in the Chapel Garden",
+    "altTitle": "Schnee im Kapellengarten",
+    "languages": [
+      "en",
+      "de"
+    ],
+    "hasTranslation": true,
+    "key": "Dm",
+    "lyrics": [
+      {
+        "lang": "en",
+        "text": "Snow settles on the broken sundial.\nWe have time to listen here."
+      },
+      {
+        "lang": "de",
+        "text": "Schnee fällt auf die zerbrochene Sonnenuhr.\nHier haben wir Zeit zum Zuhören."
+      }
+    ]
+  },
+  {
+    "id": 1016,
+    "title": "Keep the Harbor Lamp",
+    "altTitle": "Hüte die Hafenlampe",
+    "languages": [
+      "en",
+      "de"
+    ],
+    "hasTranslation": true,
+    "key": "F",
+    "lyrics": [
+      {
+        "lang": "en",
+        "text": "Keep the harbor lamp above the foam.\nI watch for it when the waves climb."
+      },
+      {
+        "lang": "de",
+        "text": "Hüte die Hafenlampe über der Gischt.\nIch suche sie, wenn die Wellen steigen."
+      }
+    ]
+  },
+  {
+    "id": 1017,
+    "title": "The Empty Chair by the Stove",
+    "altTitle": "Der leere Stuhl am Ofen",
+    "languages": [
+      "en",
+      "de"
+    ],
+    "hasTranslation": true,
+    "key": "Gm",
+    "lyrics": [
+      {
+        "lang": "en",
+        "text": "The chair by the stove stays empty.\nHold the names we say through tears."
+      },
+      {
+        "lang": "de",
+        "text": "Der Stuhl am Ofen bleibt leer.\nBewahre die Namen, die wir unter Tränen sagen."
+      }
+    ]
+  },
+  {
+    "id": 1018,
+    "title": "Thread Through the Needle",
+    "altTitle": "Faden durchs Nadelöhr",
+    "languages": [
+      "en",
+      "de"
+    ],
+    "hasTranslation": true,
+    "key": "C",
+    "lyrics": [
+      {
+        "lang": "en",
+        "text": "Teach my hands to mend the seam.\nGive me patience with the torn cloth."
+      },
+      {
+        "lang": "de",
+        "text": "Lehre meine Hände, die Naht zu flicken.\nGib mir Geduld mit dem zerrissenen Stoff."
+      }
+    ]
+  },
+  {
+    "id": 1019,
+    "title": "Footprints Across the Salt Flat",
+    "altTitle": "Spuren auf der Salzebene",
+    "languages": [
+      "en",
+      "de"
+    ],
+    "hasTranslation": true,
+    "key": "D",
+    "lyrics": [
+      {
+        "lang": "en",
+        "text": "Our footprints cross the shining salt.\nWalk beside us through the glare."
+      },
+      {
+        "lang": "de",
+        "text": "Unsere Spuren kreuzen das glänzende Salz.\nGeh neben uns durch das grelle Licht."
+      }
+    ]
+  },
+  {
+    "id": 1020,
+    "title": "A Bench Beneath the Pear Tree",
+    "altTitle": "Eine Bank unter dem Birnbaum",
+    "languages": [
+      "en",
+      "de"
+    ],
+    "hasTranslation": true,
+    "key": "G",
+    "lyrics": [
+      {
+        "lang": "en",
+        "text": "Under the pear tree, set down your bag.\nListen to the branches in the wind."
+      },
+      {
+        "lang": "de",
+        "text": "Stell deine Tasche unter dem Birnbaum ab.\nHör den Zweigen im Wind zu."
+      }
+    ]
+  },
+  {
+    "id": 1021,
+    "title": "Soft Chalk on the Pavement",
+    "altTitle": "Kreide auf dem Pflaster",
+    "languages": [
+      "en",
+      "de"
+    ],
+    "hasTranslation": true,
+    "key": "Bb",
+    "lyrics": [
+      {
+        "lang": "en",
+        "text": "The rain took every line of chalk.\nLet me draw a doorway again."
+      },
+      {
+        "lang": "de",
+        "text": "Der Regen nahm jeden Kreidestrich mit.\nLass mich noch einmal eine Tür zeichnen."
+      }
+    ]
+  },
+  {
+    "id": 1022,
+    "title": "Under the Glasshouse Eaves",
+    "altTitle": "Unter dem Dach des Glashauses",
+    "languages": [
+      "en",
+      "de"
+    ],
+    "hasTranslation": true,
+    "key": "A",
+    "lyrics": [
+      {
+        "lang": "en",
+        "text": "Wind shakes the glasshouse eaves.\nShelter the seedlings through the night."
+      },
+      {
+        "lang": "de",
+        "text": "Wind rüttelt am Dach des Glashauses.\nSchütze die Setzlinge durch die Nacht."
+      }
+    ]
+  },
+  {
+    "id": 1023,
+    "title": "An Anchor Made of Linen",
+    "altTitle": "Ein Anker aus Leinen",
+    "languages": [
+      "en",
+      "de"
+    ],
+    "hasTranslation": true,
+    "key": "Em",
+    "lyrics": [
+      {
+        "lang": "en",
+        "text": "My worn sail hangs above the bed.\nIts folded corners hold the wind I remember."
+      },
+      {
+        "lang": "de",
+        "text": "Mein abgenutztes Segel hängt über dem Bett.\nIn seinen Falten liegt der Wind, an den ich denke."
+      }
+    ]
+  },
+  {
+    "id": 1024,
+    "title": "Steps Down to the Ferry",
+    "altTitle": "Stufen hinab zur Fähre",
+    "languages": [
+      "en",
+      "de"
+    ],
+    "hasTranslation": true,
+    "key": "F",
+    "lyrics": [
+      {
+        "lang": "en",
+        "text": "Wait for me at the ferry steps.\nThe boards are slick and I need a hand."
+      },
+      {
+        "lang": "de",
+        "text": "Warte an den Stufen zur Fähre auf mich.\nDie Bretter sind glatt und ich brauche eine Hand."
+      }
+    ]
+  },
+  {
+    "id": 1025,
+    "title": "A Bucket Full of Stars",
+    "languages": [
+      "en"
+    ],
+    "hasTranslation": false,
+    "key": "G",
+    "lyrics": [
+      {
+        "lang": "en",
+        "text": "Draw up water from the well at night.\nSee the stars spill over the rim."
+      }
+    ]
+  },
+  {
+    "id": 1026,
+    "title": "Kiesel im Mantel",
+    "languages": [
+      "de"
+    ],
+    "hasTranslation": false,
+    "key": "C",
+    "lyrics": [
+      {
+        "lang": "de",
+        "text": "Im Mantel steckt ein Kiesel vom Fluss.\nEr erinnert mich an den hellen Tag."
+      }
+    ]
+  },
+  {
+    "id": 1027,
+    "title": "Fold the Map at Dusk",
+    "languages": [
+      "en"
+    ],
+    "hasTranslation": false,
+    "key": "Am",
+    "lyrics": [
+      {
+        "lang": "en",
+        "text": "I fold the map along the river.\nWatch over the road I cannot see."
+      }
+    ]
+  },
+  {
+    "id": 1028,
+    "title": "Stille über dem Bahnhof",
+    "languages": [
+      "de"
+    ],
+    "hasTranslation": false,
+    "key": "Dm",
+    "lyrics": [
+      {
+        "lang": "de",
+        "text": "Der letzte Zug ist abgefahren.\nDie Stille bleibt bei mir am Gleis."
+      }
+    ]
+  }
+]
