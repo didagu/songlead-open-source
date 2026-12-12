@@ -26,3 +26,19 @@ export function formatSetText(set: Pick<SavedSet, 'name' | 'seed' | 'slots'>, so
   lines.push('', `Seed: ${set.seed}`);
   return lines.join('\n');
 }
+
+export function downloadSetText(
+  set: Pick<SavedSet, 'name' | 'seed' | 'slots'>,
+  songsById: Map<number, Song>,
+): void {
+  const text = formatSetText(set, songsById);
+  const blob = new Blob([text], { type: 'text/plain;charset=utf-8' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = 'songlead-set.txt';
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  URL.revokeObjectURL(url);
+}

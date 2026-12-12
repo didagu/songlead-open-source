@@ -1,8 +1,8 @@
 import { useState } from 'react';
 import { toast } from 'sonner';
-import { Bookmark, ChevronDown, Play, Share2, Trash2 } from 'lucide-react';
+import { Bookmark, ChevronDown, Download, Play, Share2, Trash2 } from 'lucide-react';
 import { songsById } from '../data';
-import { formatSetText, type SavedSet } from '../lib/share';
+import { downloadSetText, formatSetText, type SavedSet } from '../lib/share';
 import { shareOrCopy, useStored } from '../storage';
 import { DRAFT_KEY, EMPTY_DRAFT, EMPTY_SETS, SETS_KEY, type Draft } from './draft';
 import { EmptyState, SectionLabel } from './common';
@@ -29,6 +29,10 @@ export default function SetsView({ onOpenSong, onLoaded }: { onOpenSong: (id: nu
     const r = await shareOrCopy(s.name, formatSetText(s, songsById));
     if (r === 'copied') toast.success('Copied to clipboard');
     if (r === 'failed') toast.error('Could not share');
+  };
+
+  const download = (s: SavedSet) => {
+    downloadSetText(s, songsById);
   };
 
   const remove = (s: SavedSet) => {
@@ -97,6 +101,9 @@ export default function SetsView({ onOpenSong, onLoaded }: { onOpenSong: (id: nu
                       </Button>
                       <Button size="sm" variant="outline" onClick={() => share(s)}>
                         <Share2 /> Share
+                      </Button>
+                      <Button size="sm" variant="outline" onClick={() => download(s)}>
+                        <Download /> Download text
                       </Button>
                       <Button
                         size="sm"
