@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { Search, SearchX, X } from 'lucide-react';
 import { songs, tagMap, tags } from '../data';
 import { allThemes, searchSongs, tagsFor } from '../lib/filters';
@@ -7,11 +7,22 @@ import { Badge } from '@/components/ui/badge';
 import { Input } from '@/components/ui/input';
 import { cn } from '@/lib/utils';
 
-export default function SearchView({ onOpenSong }: { onOpenSong: (id: number) => void }) {
+export default function SearchView({
+  onOpenSong,
+  focusNonce = 0,
+}: {
+  onOpenSong: (id: number) => void;
+  focusNonce?: number;
+}) {
   const [text, setText] = useState('');
   const [theme, setTheme] = useState<string | null>(null);
+  const inputRef = useRef<HTMLInputElement>(null);
   const themes = useMemo(() => allThemes(tags), []);
   const hits = useMemo(() => searchSongs(songs, tagMap, { text, theme }), [text, theme]);
+
+  useEffect(() => {
+    inputRef.current?.focus();
+  }, [focusNonce]);
 
   return (
     <div className="space-y-4">
@@ -19,13 +30,13 @@ export default function SearchView({ onOpenSong }: { onOpenSong: (id: number) =>
         <div className="relative">
           <Search className="pointer-events-none absolute top-1/2 left-3 size-4 -translate-y-1/2 text-muted-foreground" />
           <Input
+            ref={inputRef}
             type="search"
             className="h-11 rounded-xl bg-card pr-10 pl-9 text-base shadow-xs [&::-webkit-search-cancel-button]:hidden"
             placeholder="Number, title or lyrics"
             aria-label="Search songs"
             value={text}
             onChange={(e) => setText(e.target.value)}
-            autoFocus
           />
           {text && (
             <button

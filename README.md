@@ -17,6 +17,10 @@ pnpm dev
 
 Open the local URL printed by Vite. Select **Generate set**, lock one song, and use **Re-roll unlocked** to see the other slots change. Save the set to find it under **Saved**. Use **Search** to find *Lanterns in the Orchard* and view both lyric languages.
 
+## Keyboard shortcuts
+
+Press `/` from any main tab to open **Search** and focus the song search field, so typing filters the catalog right away. The shortcut is ignored while you type in an editable field and while a dialog is open.
+
 ## Test and build
 
 ```sh
