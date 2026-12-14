@@ -4,6 +4,7 @@ import {
   ChevronDown,
   ChevronUp,
   Dices,
+  HelpCircle,
   Lock,
   LockOpen,
   RefreshCw,
@@ -49,6 +50,7 @@ export default function GeneratorView({ onOpenSong }: { onOpenSong: (id: number)
   const [optionsOpen, setOptionsOpen] = useState(false);
   const [saveOpen, setSaveOpen] = useState(false);
   const [saveName, setSaveName] = useState('');
+  const [showKeyHelp, setShowKeyHelp] = useState(false);
 
   const praiseCount = splitCount(draft.count, draft.praiseShare);
   const hasSet = draft.slots.length > 0;
@@ -221,8 +223,37 @@ export default function GeneratorView({ onOpenSong }: { onOpenSong: (id: number)
               <Button variant="outline" size="icon" onClick={openSave} aria-label="Save">
                 <Save />
               </Button>
+              <Button
+                variant="outline"
+                size="icon"
+                onClick={() => setShowKeyHelp((p) => !p)}
+                aria-expanded={showKeyHelp}
+                aria-controls="key-help"
+                aria-label="Explain key transitions"
+              >
+                <HelpCircle />
+              </Button>
             </div>
           </Card>
+
+          {showKeyHelp && (
+            <Card id="key-help" className="gap-3 p-4 shadow-sm">
+              <SectionLabel>Key transitions</SectionLabel>
+              <p className="text-sm text-muted-foreground">
+                Praise songs chain through nearby keys. Each badge shows how a song&apos;s key relates to the
+                previous praise song.
+              </p>
+              <ul className="text-sm text-muted-foreground space-y-1 list-disc pl-5">
+                {Object.values(RELATION_LABEL).map((label) => (
+                  <li key={label}>{label}</li>
+                ))}
+              </ul>
+              <p className="text-sm text-muted-foreground">
+                <strong>key jump</strong> means the key changes outside these smooth steps. Songs without a
+                known key show no badge.
+              </p>
+            </Card>
+          )}
 
           <ol className="space-y-2">
             {draft.slots.map((slot, i) => {
