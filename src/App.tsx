@@ -5,6 +5,7 @@ import SearchView from './components/SearchView';
 import SetsView from './components/SetsView';
 import SongView from './components/SongView';
 import { songsById } from './data';
+import { shouldOpenSearch } from './lib/shortcuts';
 import { useTheme } from './theme';
 import { Button } from '@/components/ui/button';
 import { Toaster } from '@/components/ui/sonner';
@@ -27,6 +28,20 @@ export default function App() {
   const [tab, setTab] = useState<Tab>('set');
   const [theme, toggleTheme] = useTheme();
   const [songId, setSongId] = useState<number | null>(songFromHash);
+  const [searchFocus, setSearchFocus] = useState(0);
+
+  useEffect(() => {
+    if (songId !== null) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      const dialogOpen = document.querySelector('[role="dialog"]') !== null;
+      if (!shouldOpenSearch(e, { target: e.target, dialogOpen })) return;
+      e.preventDefault();
+      setTab('search');
+      setSearchFocus((n) => n + 1);
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [songId]);
 
   useEffect(() => {
     const onHash = () => setSongId(songFromHash());
@@ -79,7 +94,7 @@ export default function App() {
           <main className="px-4 pt-5 pb-[calc(6rem+env(safe-area-inset-bottom))]">
             <div key={tab} className="animate-in fade-in-0 slide-in-from-bottom-1 duration-200">
               {tab === 'set' && <GeneratorView onOpenSong={openSong} />}
-              {tab === 'search' && <SearchView onOpenSong={openSong} />}
+              {tab === 'search' && <SearchView onOpenSong={openSong} focusNonce={searchFocus} />}
               {tab === 'saved' && <SetsView onOpenSong={openSong} onLoaded={() => setTab('set')} />}
             </div>
           </main>
